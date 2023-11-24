@@ -6,6 +6,6 @@
 
 ***
 
-**일정 계획**
+# 일정 계획
 
 [스프레드 시트](https://docs.google.com/spreadsheets/d/19CQ5YkjO3VfYkQTMYOUKRNHgB1IBiLqRgjSjUpY20T0/edit#gid=0)

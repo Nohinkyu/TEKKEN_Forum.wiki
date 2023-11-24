@@ -4,3 +4,8 @@
 
 철권 게임 유저를 대상으로 한 게임 유틸 애플리케이션
 
+***
+
+**일정 계획**
+
+[스프레드 시트](https://docs.google.com/spreadsheets/d/19CQ5YkjO3VfYkQTMYOUKRNHgB1IBiLqRgjSjUpY20T0/edit#gid=0)

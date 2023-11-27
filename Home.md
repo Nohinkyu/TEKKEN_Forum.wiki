@@ -22,3 +22,7 @@
 # 기술 검토
 
 [Navigation Graph 분석](https://docs.google.com/document/d/1VRTZw1q-CIWik8UC1xSwgEH-ieJ6OtaxaXSoY3dYpwA/edit)
+
+# 버그 픽스
+
+[버그 픽스 내용](https://docs.google.com/document/d/1uzhxP4MOWXCLUKvvdGCIwhxnoT02QmIAK5O6I8Cckfw/edit)
